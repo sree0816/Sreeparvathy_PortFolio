@@ -67,7 +67,7 @@ function Skills() {
             <Card.Body>
               <Card.Title>SQL</Card.Title>
               <Card.Text>
-                <ProgressBar animated now={85}/>
+                <ProgressBar animated now={75}/>
               </Card.Text>
             </Card.Body>
           </Card>
@@ -102,7 +102,7 @@ function Skills() {
             <Card.Body>
               <Card.Title>Javascript</Card.Title>
               <Card.Text>
-                <ProgressBar animated now={85}/>
+                <ProgressBar animated now={65}/>
               </Card.Text>
             </Card.Body>
           </Card>
@@ -115,7 +115,7 @@ function Skills() {
             <Card.Body>
               <Card.Title>Bootstrap</Card.Title>
               <Card.Text>
-                <ProgressBar animated now={85}/>
+                <ProgressBar animated now={90}/>
               </Card.Text>
             </Card.Body>
           </Card>
@@ -128,7 +128,7 @@ function Skills() {
             <Card.Body>
               <Card.Title>React</Card.Title>
               <Card.Text>
-                <ProgressBar animated now={85}/>
+                <ProgressBar animated now={55}/>
               </Card.Text>
             </Card.Body>
           </Card>
@@ -152,7 +152,7 @@ function Skills() {
             <Card.Body>
               <Card.Title>Git</Card.Title>
               <Card.Text>
-                <ProgressBar animated now={80}/>
+                <ProgressBar animated now={70}/>
               </Card.Text>
             </Card.Body>
           </Card>

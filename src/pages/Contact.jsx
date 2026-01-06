@@ -17,6 +17,10 @@ function Contact() {
 
         {/* <h3 style={{margin:"40px", textAlign:"center"}}>Contact</h3> */}
         <Form style={{margin:"40px 10%",width:"80%"}}>
+          {/* <Form.Group className="mb-3" controlId="formBasicText">
+        <Form.Label>Name</Form.Label>
+        <Form.Control type="text" placeholder="Name" />
+      </Form.Group> */}
       <Form.Group className="mb-3" controlId="formBasicEmail">
         <Form.Label>Email address</Form.Label>
         <Form.Control type="email" placeholder="Enter email" />
@@ -25,16 +29,16 @@ function Contact() {
 
       <Form.Group className="mb-3" controlId="formBasicText">
         <Form.Label>Message</Form.Label>
-        <Form.Control type="password" placeholder="Message" />
+        <Form.Control type="email" placeholder="Message" />
       </Form.Group>
-      <Button variant="primary" type="submit">
+      <Button variant="primary" type="submit" style={{margin:"20px 40%"}}>
         Submit
       </Button>
     </Form>
 
       </div>
       <div style={style.div1}>
-          <div ><CiMail style={{width:'100%',height:"60px",padding:"0 25%",}}/></div>
+          <div ><a href="mailto:sreeparvathy0816@gmail.com"></a><CiMail style={{width:'100%',height:"60px",padding:"0 25%",}}/></div>
           <div ><FaLinkedin style={{width:'100%',height:"60px",padding:"0 25%"}}/></div>
           <div ><FaGithubSquare style={{width:'100%',height:"60px",padding:"0 25%"}}/></div>
         </div>
